@@ -1,0 +1,234 @@
+/* Konfigurasi Warna & Font */
+:root {
+    --blue-dark: #003366;
+    --gold: #FFD700;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+    color: #4b5563;
+}
+
+/*Perubahawan warna section contact*/
+
+.text-theme-kontak h2{
+    color:#4b5563;
+}
+
+.text-theme-kontak h3{
+    color:#4b5563 ;
+}
+
+.text-theme-kontak p{
+    color: #4b5563;
+}
+
+/* ketika dark Mode pada program */
+.text-theme-program h2{
+    color:#4b5563;
+}
+/*Warna pada Teks Acara Sekolah*/
+.text-theme-event h2{
+    color:#4b5563;
+}
+
+.bg-blue-dark { background-color: var(--blue-dark); }
+.text-gold { color: var(--gold); }
+.border-gold { border-color: var(--gold); }
+.ring-gold { --tw-ring-color: var(--gold); }
+
+/* Animasi Garis Bawah untuk Link Navbar */
+.hidden.md\:flex .space-x-6 > a {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 5px;
+}
+.hidden.md\:flex .space-x-6 > a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--gold);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease-in-out;
+}
+.hidden.md\:flex .space-x-6 > a:hover::after {
+    transform: scaleX(1);
+}
+
+/* Logika Dropdown Profil (Hover-based) */
+.dropdown .dropdown-menu {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+}
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Styling untuk Modal Berita */
+body.modal-active {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+/* Styling untuk Image Slider (Beranda) */
+.slider-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+    animation: zoom 20s infinite;
+}
+.slider-image.active {
+    opacity: 1;
+}
+@keyframes zoom {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* --- Styling untuk Carousel --- */
+#event-carousel-track,
+#gallery-carousel-track {
+    transition: transform 0.5s ease-in-out;
+}
+
+/* --- PENAMBAHAN UNTUK EFEK GALERI --- */
+.gallery-card-image {
+    transition: transform 0.3s ease-in-out;
+}
+.group:hover .gallery-card-image {
+    transform: scale(1.1);
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    border: 1px solid #e5e7eb;
+    width: 40px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.carousel-btn:hover {
+    background-color: white;
+    border-color: #d1d5db;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.carousel-btn.left-2, .carousel-btn.md\:left-4 {
+    left: 0;
+    border-radius: 0 0.5rem 0.5rem 0;
+}
+.carousel-btn.right-2, .carousel-btn.md\:right-4 {
+    right: 0;
+    border-radius: 0.5rem 0 0 0.5rem;
+}
+
+/* Styling untuk Animasi Footer */
+.footer-links a {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 4px;
+    display: inline-block;
+}
+.footer-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out;
+}
+.footer-links a:hover::after {
+    transform: scaleX(1);
+}
+.social-icons a {
+    transition: transform 0.3s ease;
+}
+.social-icons a:hover {
+    transform: translateY(-3px);
+}
+
+/* === PENAMBAHAN UNTUK ANIMASI HOVER PADA KARTU PROGRAM DAN GAMBAR PENDAFTARAN === */
+/* Efek hover untuk kartu program (mengangkat dan bayangan) */
+.program-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Efek hover untuk gambar pendaftaran (membesar) */
+.registration-image {
+    transition: transform 0.3s ease-in-out;
+}
+.registration-image:hover {
+    transform: scale(1.05);
+}
+
+/* Animasi untuk teks di dalam kartu program */
+.program-card h3,
+.program-card p {
+    transition: transform 0.3s ease-out;
+}
+
+.program-card:hover h3 {
+    transform: translateY(-4px);
+}
+
+.program-card:hover p {
+    transform: translateY(-6px);
+}
+
+/* Animasi hover untuk kartu kontak */
+.contact-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Tambahan untuk kartu pendaftaran */
+.registration-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.registration-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.registration-card .registration-button {
+    transition: transform 0.3s ease;
+}
+.registration-card:hover .registration-button {
+    transform: translateY(-4px);
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bali Star Academy | Karakter Ilahi</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="projectfinal.css">
+</head>
+<body class="bg-gray-100">
+
+    <nav id="navbar" class="bg-white text-blue-dark shadow-lg fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#beranda">
+                <img src="aset/3D BSA LOGO.png" alt="Bali Star Academy" class="h-11" onerror="this.onerror=null;this.src='https://placehold.co/150x50/003366/FFFFFF?text=Logo+Error';">
+            </a>
+            <!--untuk tampilan Mobile Menu dan Fitur pada Navbar-->
+            <div class="hidden md:flex items-center">
+                <div class="flex items-center space-x-6">
+                    <a href="#beranda" class="hover:text-gold transition" data-id="Beranda" data-en="Home">Beranda</a>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle hover:text-gold transition flex items-center"> 
+                            <span data-id="Profil" data-en="Profile">Profil</span> <i class="fas fa-chevron-down ml-2 text-xs transition-transform duration-300"></i>
+                        </button>
+                        <div class="dropdown-menu absolute left-0 mt-2 w-48 bg-white text-black rounded-md shadow-xl py-1">
+                            <a href="sejarah.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Sejarah Sekolah" data-en="School History">Sejarah Sekolah</a>
+                            <a href="visimisi.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Visi-Misi & Nilai" data-en="Vision-Mission & Values">Visi-Misi & Nilai</a>
+                            <a href="gurukaryawan.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Guru & Karyawan" data-en="Teachers & Staff">Guru & Karyawan</a>
+                            <a href="aset/KALENDER_AKADEMIK_GENAP_2425.pdf" target="_blank" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Kalender Akademik" data-en="Academic Calendar">Kalender Akademik</a>
+                        </div>
+                    </div>
+                    <a href="#program" class="hover:text-gold transition" data-id="Program" data-en="Programs">Program</a>
+                    <a href="#pendaftaran" class="hover:text-gold transition" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a>
+                    <a href="#event" class="hover:text-gold transition" data-id="Event" data-en="Events">Event</a>
+                    <a href="#galeri" class="hover:text-gold transition" data-id="Galeri" data-en="Gallery">Galeri</a>
+                    <a href="#kontak" class="hover:text-gold transition" data-id="Kontak" data-en="Contact">Kontak</a>
+                </div>
+                
+                <div class="flex items-center space-x-4 ml-6 border-l pl-6 border-gray-300">
+                    <button id="lang-switcher" class="hover:text-gold transition font-semibold text-sm">EN</button>
+                </div>
+            </div>
+
+            <div class="md:hidden flex items-center space-x-4">
+                <button id="lang-switcher-mobile" class="hover:text-gold transition font-semibold text-sm text-blue-dark">EN</button>
+                <button id="mobile-menu-button" class="text-blue-dark focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!--Section untuk tampilan pada Mobile Menu-->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 text-blue-dark">
+            <a href="#beranda" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Beranda" data-en="Home">Beranda</a>
+            <a href="#" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Profil" data-en="Profile">Profil</a>
+            <a href="#program" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Program Keahlian" data-en="Expertise Programs">Program Keahlian</a>
+            <a href="#pendaftaran" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a>
+            <a href="#event" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Event" data-en="Events">Event</a>
+            <a href="#galeri" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Galeri" data-en="Gallery">Galeri</a>
+            <a href="#kontak" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Kontak" data-en="Contact">Kontak</a>
+        </div>
+    </nav>
+    <!--Section untuk tampilan Beranda-->
+    <section id="beranda" class="pt-24 bg-blue-dark relative h-screen">
+        <div id="image-slider" class="absolute inset-0 w-full h-full overflow-hidden">
+            <img src="aset/balistaracademy.png" alt="Foto Sekolah 1" class="slider-image">
+            <img src="aset/BSA2.JPG" alt="Foto Siswa 2" class="slider-image">
+            <img src="aset/BSA3.JPG" alt="Foto Kegiatan 3" class="slider-image">
+            <img src="aset/DSC_8907.jpg" alt="Foto Fasilitas 4" class="slider-image">
+            <img src="aset/DSC_9231.jpg" alt="Foto Prestasi 5" class="slider-image">
+        </div>
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="container mx-auto px-6 h-full flex items-center relative z-10">
+            <div class="md:w-1/2 text-white text-center md:text-left">
+                <h3 class="text-2xl font-medium" data-id="Selamat Datang di" data-en="Welcome to">Selamat Datang di</h3>
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Bali Star Academy</h1>
+                <p class="mt-4 text-lg text-gray-300" data-id="Menjadi sumber informasi utama dan gerbang pendaftaran bagi calon siswa dan orang tua yang mencari pendidikan berkualitas." data-en="Becoming the main source of information and registration gateway for prospective students and parents seeking quality education.">Menjadi sumber informasi utama dan gerbang pendaftaran bagi calon siswa dan orang tua yang mencari pendidikan berkualitas.</p>
+                <a href="#pendaftaran" class="mt-8 inline-block bg-gold text-blue-dark font-bold py-3 px-8 rounded-full hover:bg-yellow-300 transition shadow-lg" data-id="Daftar Sekarang" data-en="Register Now">Daftar Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!--Section untuk Program Sekolah BSA-->
+    <section id="program" class="py-16 bg-program-custom text-theme-program">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-blue-dark mb-12" data-id="Program Keahlian" data-en="Expertise Programs">Program Keahlian</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="program-card group bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                    <img src="aset/TKSD.jpg" alt="SDTK" class="w-full h-48 max-auto block">
+                    <div class="p-8 text-center">
+                        <h3 class="text-2xl font-bold text-blue-dark mb-3" data-id="SDTK" data-en="Primary School">SDTK</h3>
+                        <p class="text-gray-600" data-id="Pendidikan dasar yang menyenangkan dengan kurikulum berbasis karakter untuk membangun fondasi belajar yang kuat." data-en="A fun primary education with a character-based curriculum to build a strong learning foundation.">Pendidikan dasar yang menyenangkan dengan kurikulum berbasis karakter untuk membangun fondasi belajar yang kuat.</p>
+                    </div>
+                </div>
+                <div class="program-card group bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                    <img src="aset/SMP.jpg" alt="SMP" class="w-full h-48 max-auto block">
+                    <div class="p-8 text-center">
+                        <h3 class="text-2xl font-bold text-blue-dark mb-3" data-id="SMP" data-en="Junior High">SMP</h3>
+                        <p class="text-gray-600" data-id="Mengembangkan potensi siswa melalui pembelajaran interaktif dan proyek kolaboratif untuk persiapan jenjang selanjutnya." data-en="Developing student potential through interactive learning and collaborative projects for preparation for the next level.">Mengembangkan potensi siswa melalui pembelajaran interaktif dan proyek kolaboratif untuk persiapan jenjang selanjutnya.</p>
+                    </div>
+                </div>
+                <div class="program-card group bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                    <img src="aset/SMAK.jpg" alt="SMAK" class="w-full h-48 max-auto block">
+                    <div class="p-8 text-center">
+                        <h3 class="text-2xl font-bold text-blue-dark mb-3" data-id="SMAK" data-en="Vocational High">SMAK</h3>
+                        <p class="text-gray-600" data-id="Program kejuruan unggulan yang mempersiapkan siswa untuk siap kerja dan melanjutkan ke pendidikan tinggi." data-en="An excellent vocational program that prepares students for the workforce and higher education.">Program kejuruan unggulan yang mempersiapkan siswa untuk siap kerja dan melanjutkan ke pendidikan tinggi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Section untuk Pendaftaran-->
+    <section id="pendaftaran" class="py-16 bg-white text-#ab5563">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-3xl font-bold mb-4" data-id="Pendaftaran Siswa Baru (PPDB)" data-en="New Student Registration (PPDB)">Pendaftaran Siswa Baru (PPDB)</h2>
+                <p class="mb-8" data-id="Proses pendaftaran di Bali Star Academy dirancang untuk mudah dan transparan. Tim kami siap membantu Anda di setiap langkah." data-en="The registration process at Bali Star Academy is designed to be easy and transparent. Our team is ready to assist you at every step.">Proses pendaftaran di Bali Star Academy dirancang untuk mudah dan transparan. Tim kami siap membantu Anda di setiap langkah.</p>
+                <a href="pendaftaran.html" target="_self" class="bg-gold text-blue-dark font-bold py-3 px-10 rounded-full hover:bg-yellow-300 transition shadow-lg text-lg" data-id="Daftar Sekarang" data-en="Register Now">Daftar Sekarang</a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="aset/DSC_8907.jpg" alt="Pendaftaran Siswa Baru" class="rounded-lg shadow-xl w-full registration-image">
+            </div>
+        </div>
+    </section>
+    <!--Section untuk Acara-->
+    <section id="event" class="py-16 bg-event-custom text-theme-event">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-blue-dark mb-12" data-id="Acara Sekolah" data-en="School Events">Acara Sekolah</h2>
+        </div>
+        <div class="relative px-4">
+            <div id="event-carousel-container" class="overflow-hidden">
+                <div id="event-carousel-track" class="flex">
+                    </div>
+            </div>
+            <button id="event-carousel-prev" class="carousel-btn left-2 md:left-4"><i class="fas fa-chevron-left"></i></button>
+            <button id="event-carousel-next" class="carousel-btn right-2 md:right-4"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+    <!--Section untuk Galeri-->
+    <section id="galeri" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-blue-dark mb-12" data-id="Galeri Fasilitas & Kegiatan" data-en="Facilities & Activities Gallery">Galeri Fasilitas & Kegiatan</h2>
+        </div>
+        <div class="relative px-4">
+            <div id="gallery-carousel-container" class="overflow-hidden">
+                <div id="gallery-carousel-track" class="flex">
+                    </div>
+            </div>
+            <button id="gallery-carousel-prev" class="carousel-btn left-2 md:left-4"><i class="fas fa-chevron-left"></i></button>
+            <button id="gallery-carousel-next" class="carousel-btn right-2 md:right-4"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+    <!--Section untuk Kontak-->
+    <section id="kontak" class="py-16 bg-kontak-custom text-theme-kontak">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-blue-dark mb-12" data-id="Hubungi Kami" data-en="Contact Us">Hubungi Kami</h2>
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold text-blue-dark mb-4" data-id="Informasi Kontak" data-en="Contact Information">Informasi Kontak</h3>
+                    <p class="text-gray-600 mb-6" data-id="Kami siap menjawab pertanyaan Anda. Silakan hubungi kami melalui detail di bawah ini atau kirimkan pesan melalui form WhatsApp di samping." data-en="We are ready to answer your questions. Please contact us through the details below or send a message via the form on WhatsApp the side.">Kami siap menjawab pertanyaan Anda. Silakan hubungi kami melalui detail di bawah ini atau kirimkan pesan melalui form WhatsApp di samping.</p>
+                    <div class="space-y-4">
+                        <p class="flex items-start"><i class="fas fa-map-marker-alt text-blue-dark w-6 mt-1"></i><span class="ml-3" data-id="<b>Alamat:</b><br>Jl. Bypass Ngurah Rai No. 247" data-en="<b>Address:</b><br>Jl. Bypass Ngurah Rai No. 247"><b>Alamat:</b><br>Jl. Bypass Ngurah Rai No. 247</span></p>
+                        <p class="flex items-center"><i class="fas fa-phone text-blue-dark w-6"></i><span class="ml-3" data-id="<b>Telepon:</b> 081216205232" data-en="<b>Phone:</b> 081216205232"><b>Telepon:</b> 081216205232</span></p>
+                        <p class="flex items-center"><i class="fas fa-envelope text-blue-dark w-6"></i><span class="ml-3" data-id="<b>Email:</b> balistaracademy@gmail.com" data-en="<b>Email:</b> balistaracademy@gmail.com"><b>Email:</b> balistaracademy@gmail.com</span></p>
+                    </div>
+                </div>
+                <div class="contact-card bg-white p-8 rounded-lg shadow-lg flex flex-col items-center justify-center text-center transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <h3 class="text-2xl font-semibold text-blue-dark mb-4" data-id="Chat Langsung via WhatsApp" data-en="Direct Chat via WhatsApp">Chat Langsung via WhatsApp</h3>
+                    <p class="text-gray-600 mb-6" data-id="Untuk konsultasi atau pertanyaan, silakan hubungi kami via WhatsApp." data-en="For consultation or questions, please contact us via WhatsApp.">Untuk konsultasi atau pertanyaan, silakan hubungi kami via WhatsApp.</p>
+                    <a href="https://wa.me/6281216205232" target="_blank" rel="noopener noreferrer" class="bg-green-500 text-white font-bold py-3 px-8 rounded-full hover:bg-green-600 transition shadow-lg text-lg flex items-center space-x-2">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        <span data-id="Chat Sekarang" data-en="Chat Now">Chat Sekarang</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Section untuk Footer-->
+    <footer class="bg-blue-dark text-white pt-12 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h1 class="text-xl font-bold text-gold mb-1">Bali Star Academy</h1>
+                    <p class="text-gray-400" data-id="Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah." data-en="Professional education based on divine character for a bright future.">Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah.</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Navigasi" data-en="Navigation">Navigasi</h3>
+                    <ul class="space-y-0 text-gray-400 footer-links">
+                        <li><a href="#beranda" class="hover:text-gold" data-id="Beranda" data-en="Home">Beranda</a></li>
+                        <li><a href="#" class="hover:text-gold" data-id="Profil" data-en="Profile">Profil</a></li>
+                        <li> <a href="#pendaftaran" class="hover:text-gold" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a></li>
+                        <li> <a href="#event" class="hover:text-gold" data-id="Event" data-en="Event">Event</a></li>
+                        <li> <a href="#galeri" class="hover:text-gold" data-id="Galeri" data-en="Gallery">Galeri</a></li>
+                        <li><a href="#kontak" class="hover:text-gold" data-id="Kontak" data-en="Contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Kontak" data-en="Contact">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>081216205232</li>
+                        <li>balistaracademy@gmail.com</li>
+                        <li>Jl. Bypass Ngurah Rai No. 247</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Ikuti Kami" data-en="Follow Us">Ikuti Kami</h3>
+                    <div class="flex space-x-4 social-icons">
+                        <a href="https://www.facebook.com/BaliStarAcademy/?locale=id_ID" target="_blank"rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/bsa.id/" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-gold"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@balistaracademy" target="_blank" rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 text-center pt-6 text-gray-500 text-sm" data-id="&copy; 2025 Bali Star Academy. All Rights Reserved." data-en="&copy; 2025 Bali Star Academy. All Rights Reserved.">
+                &copy; 2025 Bali Star Academy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-container" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black bg-opacity-50 hidden">
+        <div id="modal-content" class="bg-white rounded-lg shadow-xl w-full max-w-2xl max-h-[90vh] overflow-y-auto">
+            </div>
+    </div>
+    
+    <script src="projectfinal.js"></script>
+</body>
+</html>

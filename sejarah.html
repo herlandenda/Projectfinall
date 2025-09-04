@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah Sekolah | Bali Star Academy</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="projectfinal.css">
+</head>
+<body class="bg-gray-100">
+
+    <nav id="navbar" class="bg-white text-blue-dark shadow-lg fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="projectfinal.html">
+                <img src="aset/3D BSA LOGO.png" alt="Bali Star Academy" class="h-11">
+            </a>
+            
+            <div class="hidden md:flex items-center">
+                <div class="flex items-center space-x-6">
+                    <a href="projectfinal.html#beranda" class="hover:text-gold transition" data-id="Beranda" data-en="Home">Beranda</a>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle hover:text-gold transition flex items-center"> 
+                            <span data-id="Profil" data-en="Profile">Profil</span> <i class="fas fa-chevron-down ml-2 text-xs transition-transform duration-300"></i>
+                        </button>
+                        <div class="dropdown-menu absolute left-0 mt-2 w-48 bg-white text-black rounded-md shadow-xl py-1">
+                            <a href="sejarah.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Sejarah Sekolah" data-en="School History">Sejarah Sekolah</a>
+                            <a href="visimisi.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Visi-Misi & Nilai" data-en="Vision-Mission & Values">Visi-Misi & Nilai</a>
+                            <a href="gurukaryawan.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Guru & Karyawan" data-en="Teachers & Staff">Guru & Karyawan</a>
+                            <a href="aset/KALENDER_AKADEMIK_GENAP_2425.pdf" target="_blank" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Kalender Akademik" data-en="Academic Calendar">Kalender Akademik</a>
+                        </div>
+                    </div>
+                    <a href="projectfinal.html#program" class="hover:text-gold transition" data-id="Program" data-en="Programs">Program</a>
+                    <a href="projectfinal.html#pendaftaran" class="hover:text-gold transition" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a>
+                    <a href="projectfinal.html#event" class="hover:text-gold transition" data-id="Event" data-en="Events">Event</a>
+                    <a href="projectfinal.html#galeri" class="hover:text-gold transition" data-id="Galeri" data-en="Gallery">Galeri</a>
+                    <a href="projectfinal.html#kontak" class="hover:text-gold transition" data-id="Kontak" data-en="Contact">Kontak</a>
+                </div>
+                <div class="flex items-center space-x-4 ml-6 border-l pl-6 border-gray-300">
+                    <button id="lang-switcher" class="hover:text-gold transition font-semibold text-sm">EN</button>
+                </div>
+            </div>
+            <div class="md:hidden flex items-center space-x-4">
+                <button id="lang-switcher-mobile" class="hover:text-gold transition font-semibold text-sm text-blue-dark">EN</button>
+                <button id="mobile-menu-button" class="text-blue-dark focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 text-blue-dark">
+            <a href="projectfinal.html#beranda" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Beranda" data-en="Home">Beranda</a>
+            <a href="#" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Profil" data-en="Profile">Profil</a>
+            <a href="projectfinal.html#program" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Program Keahlian" data-en="Expertise Programs">Program</a>
+            <a href="projectfinal.html#pendaftaran" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a>
+            <a href="projectfinal.html#event" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Event" data-en="Events">Event</a>
+            <a href="projectfinal.html#galeri" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Galeri" data-en="Gallery">Galeri</a>
+            <a href="projectfinal.html#kontak" class="block py-2 px-4 text-sm hover:bg-gold hover:text-blue-dark" data-id="Kontak" data-en="Contact">Kontak</a>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-16">
+        <section id="sejarah" class="container mx-auto px-6">
+            <h1 class="text-4xl font-extrabold text-blue-dark text-center mb-4" data-id="Sejarah Bali Star Academy" data-en="History of Bali Star Academy">Sejarah Bali Star Academy</h1>
+            <p class="text-center text-gray-500 mb-12" data-id="Perjalanan kami dalam membangun generasi berkarakter ilahi." data-en="Our journey in building a generation with Divine character.">Perjalanan kami dalam membangun generasi berkarakter Ilahi.</p>
+
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                <p class="text-gray-700 leading-relaxed mb-6" data-id="<strong>Tahun Pendirian</strong> - Bali Star Academy didirikan dengan sebuah mimpi sederhana: untuk menciptakan lingkungan pendidikan yang tidak hanya unggul dalam akademis, tetapi juga kuat dalam pembentukan karakter. Berawal dari sebuah bangunan kecil dengan segelintir siswa, semangat para pendiri untuk memberikan pendidikan berkualitas menjadi fondasi utama sekolah ini." data-en="<strong>Founding Year</strong> - Bali Star Academy was founded with a simple dream: to create an educational environment that not only excels academically, but is also strong in character building. Starting from a small building with a handful of students, the founders' passion for providing quality education became the main foundation of this school.">
+                    <strong>Tahun Pendirian</strong> - Bali Star Academy didirikan dengan sebuah mimpi sederhana: untuk menciptakan lingkungan pendidikan yang tidak hanya unggul dalam akademis, tetapi juga kuat dalam pembentukan karakter. Berawal dari sebuah bangunan kecil dengan segelintir siswa, semangat para pendiri untuk memberikan pendidikan berkualitas menjadi fondasi utama sekolah ini.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-6" data-id="<strong>Tahun Perkembangan</strong> - Seiring berjalannya waktu, kepercayaan masyarakat terus meningkat. Kami memperluas fasilitas, menambah jenjang pendidikan dari SDTK, SMP, hingga SMAK, dan mengembangkan kurikulum yang adaptif terhadap perkembangan zaman. Setiap langkah yang kami ambil selalu berlandaskan pada nilai-nilai inti yang kami pegang teguh." data-en="<strong>Development Years</strong> - As time went on, public trust continued to grow. We expanded facilities, added educational levels from Elementary, Junior High, to Vocational High School, and developed a curriculum adaptive to the changing times. Every step we took was always based on the core values we hold dear.">
+                    <strong>Tahun Perkembangan</strong> - Seiring berjalannya waktu, kepercayaan masyarakat terus meningkat. Kami memperluas fasilitas, menambah jenjang pendidikan dari SDTK, SMP, hingga SMAK, dan mengembangkan kurikulum yang adaptif terhadap perkembangan zaman. Setiap langkah yang kami ambil selalu berlandaskan pada nilai-nilai inti yang kami pegang teguh.
+                </p>
+                <p class="text-gray-700 leading-relaxed" data-id="Hingga hari ini, Bali Star Academy terus berkomitmen untuk mencetak lulusan yang tidak hanya cerdas secara intelektual, tetapi juga memiliki integritas, kepedulian, dan siap menjadi pemimpin di masa depan. Perjalanan kami masih panjang, dan kami mengundang Anda untuk menjadi bagian dari sejarah kami selanjutnya." data-en="To this day, Bali Star Academy remains committed to producing graduates who are not only intellectually smart, but also possess integrity, compassion, and are ready to become future leaders. Our journey is still long, and we invite you to be a part of our next history.">
+                    Hingga hari ini, Bali Star Academy terus berkomitmen untuk mencetak lulusan yang tidak hanya cerdas secara intelektual, tetapi juga memiliki integritas, kepedulian, dan siap menjadi pemimpin di masa depan. Perjalanan kami masih panjang, dan kami mengundang Anda untuk menjadi bagian dari sejarah kami selanjutnya.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!--Section untuk Footer-->
+    <footer class="bg-blue-dark text-white pt-12 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h1 class="text-xl font-bold text-gold mb-1">Bali Star Academy</h1>
+                    <p class="text-gray-400" data-id="Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah." data-en="Professional education based on divine character for a bright future.">Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah.</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Navigasi" data-en="Navigation">Navigasi</h3>
+                    <ul class="space-y-0 text-gray-400 footer-links">
+                        <li><a href="projectfinal.html#beranda" class="hover:text-gold" data-id="Beranda" data-en="Home">Beranda</a></li>
+                        <li><a href="projectfinal.html#profil" class="hover:text-gold" data-id="Profil" data-en="Profile">Profil</a></li>
+                        <li> <a href="projectfinal.html#pendaftaran" class="hover:text-gold" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a></li>
+                        <li> <a href="projectfinal.html#event" class="hover:text-gold" data-id="Event" data-en="Event">Event</a></li>
+                        <li> <a href="projectfinal.html#galeri" class="hover:text-gold" data-id="Galeri" data-en="Gallery">Galeri</a></li>
+                        <li><a href="projectfinal.html#kontak" class="hover:text-gold" data-id="Kontak" data-en="Contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Kontak" data-en="Contact">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>081216205232</li>
+                        <li>balistaracademy@gmail.com</li>
+                        <li>Jl. Bypass Ngurah Rai No. 247</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Ikuti Kami" data-en="Follow Us">Ikuti Kami</h3>
+                    <div class="flex space-x-4 social-icons">
+                        <a href="https://www.facebook.com/BaliStarAcademy/?locale=id_ID" target="_blank"rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/bsa.id/" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-gold"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@balistaracademy" target="_blank" rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 text-center pt-6 text-gray-500 text-sm" data-id="&copy; 2025 Bali Star Academy. All Rights Reserved." data-en="&copy; 2025 Bali Star Academy. All Rights Reserved.">
+                &copy; 2025 Bali Star Academy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <script src="projectfinal.js"></script>
+</body>
+</html>

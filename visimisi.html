@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visi, Misi & Nilai | Bali Star Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="projectfinal.css">
+</head>
+<body class="bg-gray-100">
+
+    <nav id="navbar" class="bg-white text-blue-dark shadow-lg fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html">
+                <img src="aset/3D BSA LOGO.png" alt="Bali Star Academy" class="h-11">
+            </a>
+            <div class="hidden md:flex items-center">
+                <div class="flex items-center space-x-6">
+                    <a href="projectfinal.html#beranda" class="hover:text-gold transition" data-id="Beranda" data-en="Home">Beranda</a>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle hover:text-gold transition flex items-center">
+                            <span data-id="Profil" data-en="Profile">Profil</span> <i class="fas fa-chevron-down ml-2 text-xs"></i>
+                        </button>
+                        <div class="dropdown-menu absolute left-0 mt-2 w-48 bg-white text-black rounded-md shadow-xl py-1">
+                            <a href="sejarah.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Sejarah Sekolah" data-en="School History">Sejarah Sekolah</a>
+                            <a href="visi-misi.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Visi-Misi & Nilai" data-en="Vision-Mission & Values">Visi-Misi & Nilai</a>
+                            <a href="gurukaryawan.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Guru & Karyawan" data-en="Teachers & Staff">Guru & Karyawan</a>
+                            <a href="aset/KALENDER_AKADEMIK_GENAP_2425.pdf" target="_blank" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Kalender Akademik" data-en="Academic Calendar">Kalender Akademik</a>
+                        </div>
+                    </div>
+                    <a href="projectfinal.html#program" class="hover:text-gold transition" data-id="Program" data-en="Programs">Program</a>
+                    <a href="projectfinal.html#pendaftaran" class="hover:text-gold transition" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a>
+                    <a href="projectfinal.html#event" class="hover:text-gold transition" data-id="Event" data-en="Events">Event</a>
+                    <a href="projectfinal.html#galeri" class="hover:text-gold transition" data-id="Galeri" data-en="Gallery">Galeri</a>
+                    <a href="projectfinal.html#kontak" class="hover:text-gold transition" data-id="Kontak" data-en="Contact">Kontak</a>
+                </div>
+                <div class="flex items-center space-x-4 ml-6 border-l pl-6 border-gray-300">
+                    <button id="lang-switcher" class="hover:text-gold transition font-semibold text-sm">EN</button>
+                </div>
+            </div>
+            <div class="md:hidden flex items-center space-x-4">
+                <button id="lang-switcher-mobile" class="hover:text-gold transition font-semibold text-sm text-blue-dark">EN</button>
+                <button id="mobile-menu-button" class="text-blue-dark focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        </nav>
+
+    <main class="pt-32 pb-16">
+        <section id="visi-misi" class="container mx-auto px-6">
+            <h1 class="text-4xl font-extrabold text-center text-blue-dark mb-12" data-id="Visi-Misi dan Nilai" data-en="Vision-Mission and Values">Visi-Misi dan Nilai</h1>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <div class="bg-white p-8 rounded-lg shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="bg-blue-100 text-blue-dark rounded-full h-16 w-16 flex items-center justify-center mb-6">
+                            <i class="fas fa-eye text-2xl"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-4" data-id="Visi Kami" data-en="Our Vision">Visi Kami</h2>
+                        <p class="text-gray-600 leading-relaxed" data-id="Sekolah yang menginspirasi pemimpin masa depan dengan pendidikan klasik dan karakter ilahi." data-en="A school that inspires future leaders with classical education and divine character.">
+                            Sekolah yang menginspirasi pemimpin masa depan dengan pendidikan klasik dan karakter ilahi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex flex-col items-center text-center">
+                             <div class="bg-blue-100 text-blue-dark rounded-full h-16 w-16 flex items-center justify-center mb-6">
+                            <i class="fas fa-bullseye text-2xl"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-blue-dark mb-4" data-id="Misi Kami" data-en="Our Mission">Misi Kami</h2>
+                        <ol class="list-decimal list-inside text-gray-600 space-y-3">
+                            <li data-id="Menerapkan metode pembelajaran klasikal serta konsep mengasihi Tuhan dan sesama." data-en="Applying classical learning methods and the concept of loving God and others.">Menerapkan metode pembelajaran klasikal serta konsep mengasihi Tuhan dan sesama.</li>
+                            <li data-id="Membangun karakter ilahi dengan mengembangkan peran serta orang tua dan ibadah yang menginspirasi." data-en="Building divine character by developing the role of parents and inspiring worship.">Membangun karakter ilahi dengan mengembangkan peran serta orang tua dan ibadah yang menginspirasi.</li>
+                            <li data-id="Memberdayakan siswa dalam mengembangkan kemampuan kepemimpinan mereka melalui kegiatan-kegiatan sekolah." data-en="Empowering students to develop their leadership skills through school activities.">Memberdayakan siswa dalam mengembangkan kemampuan kepemimpinan mereka melalui kegiatan-kegiatan sekolah.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                <div class="flex flex-col items-center text-center mb-10">
+                    <div class="bg-blue-100 text-blue-dark rounded-full h-16 w-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-gem text-2xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-blue-dark" data-id="Nilai Kami" data-en="Our Values">Nilai Kami</h2>
+                </div>
+                
+                <div class="max-w-4xl mx-auto space-y-6">
+                    <div>
+                        <p class="text-gray-800 font-semibold" data-id="1. Respect (Hormat)" data-en="1. Respect">1. Respect (Hormat)</p>
+                        <p class="text-gray-600 pl-4" data-id="Siswa diajarkan untuk menghormati semua orang, termasuk teman kelas, guru dan orang tua sebagai cerminan dari ajaran Kristus untuk menghormati satu sama yang lain." data-en="Students are taught to respect everyone, including classmates, teachers and parents as a reflection of Christ's teaching to respect one another.">Siswa diajarkan untuk menghormati semua orang, termasuk teman kelas, guru dan orang tua sebagai cerminan dari ajaran Kristus untuk menghormati satu sama yang lain.</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-800 font-semibold" data-id="2. Love (Cinta)" data-en="2. Love">2. Love (Cinta)</p>
+                        <p class="text-gray-600 pl-4" data-id="Menanamkan nilai Kristiani yang mendorong siswa untuk menunjukkan kasih sayang dan perhatian kepada sesama." data-en="Instilling Christian values that encourage students to show love and care for others.">Menanamkan nilai Kristiani yang mendorong siswa untuk menunjukkan kasih sayang dan perhatian kepada sesama.</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-800 font-semibold" data-id="3. Integrity (Integritas)" data-en="3. Integrity">3. Integrity (Integritas)</p>
+                        <p class="text-gray-600 pl-4" data-id="Mengajarkan siswa untuk bertindak dengan jujur dan konsisten dengan nilai-nilai moral dan etika Kristiani." data-en="Teaching students to act honestly and consistently with Christian moral and ethical values.">Mengajarkan siswa untuk bertindak dengan jujur dan konsisten dengan nilai-nilai moral dan etika Kristiani.</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-800 font-semibold" data-id="4. Family (Keluarga)" data-en="4. Family">4. Family (Keluarga)</p>
+                        <p class="text-gray-600 pl-4" data-id="Menanamkan pentingnya hubungan keluarga yang kuat dan saling mendukung." data-en="Instilling the importance of strong and mutually supportive family relationships.">Menanamkan pentingnya hubungan keluarga yang kuat dan saling mendukung.</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-800 font-semibold" data-id="5. Enthusiasm (Antusiasme)" data-en="5. Enthusiasm">5. Enthusiasm (Antusiasme)</p>
+                        <p class="text-gray-600 pl-4" data-id="Mendorong siswa semangat dalam segala aktivitas sebagai wujud Syukur dan pengabdian kepada Tuhan." data-en="Encouraging students to be enthusiastic in all activities as a form of Gratitude and devotion to God.">Mendorong siswa semangat dalam segala aktivitas sebagai wujud Syukur dan pengabdian kepada Tuhan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <!--Section untuk Footer-->
+    <footer class="bg-blue-dark text-white pt-12 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h1 class="text-xl font-bold text-gold mb-1">Bali Star Academy</h1>
+                    <p class="text-gray-400" data-id="Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah." data-en="Professional education based on divine character for a bright future.">Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah.</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Navigasi" data-en="Navigation">Navigasi</h3>
+                    <ul class="space-y-0 text-gray-400 footer-links">
+                        <li><a href="projectfinal.html#beranda" class="hover:text-gold" data-id="Beranda" data-en="Home">Beranda</a></li>
+                        <li><a href="projectfinal.html#profil" class="hover:text-gold" data-id="Profil" data-en="Profile">Profil</a></li>
+                        <li> <a href="projectfinal.html#pendaftaran" class="hover:text-gold" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a></li>
+                        <li> <a href="projectfinal.html#event" class="hover:text-gold" data-id="Event" data-en="Event">Event</a></li>
+                        <li> <a href="projectfinal.html#galeri" class="hover:text-gold" data-id="Galeri" data-en="Gallery">Galeri</a></li>
+                        <li><a href="projectfinal.html#kontak" class="hover:text-gold" data-id="Kontak" data-en="Contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Kontak" data-en="Contact">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>081216205232</li>
+                        <li>balistaracademy@gmail.com</li>
+                        <li>Jl. Bypass Ngurah Rai No. 247</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Ikuti Kami" data-en="Follow Us">Ikuti Kami</h3>
+                    <div class="flex space-x-4 social-icons">
+                        <a href="https://www.facebook.com/BaliStarAcademy/?locale=id_ID" target="_blank"rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/bsa.id/" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-gold"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@balistaracademy" target="_blank" rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 text-center pt-6 text-gray-500 text-sm" data-id="&copy; 2025 Bali Star Academy. All Rights Reserved." data-en="&copy; 2025 Bali Star Academy. All Rights Reserved.">
+                &copy; 2025 Bali Star Academy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <script src="projectfinal.js"></script>
+</body>
+</html>

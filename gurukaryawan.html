@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru-Karyawan | Bali Star Academy</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="projectfinal.css">
+</head>
+<body class="bg-gray-100">
+
+    <nav id="navbar" class="bg-white text-blue-dark shadow-lg fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="projectfinal.html">
+                <img src="aset/3D BSA LOGO.png" alt="Bali Star Academy" class="h-11">
+            </a>
+            <div class="hidden md:flex items-center">
+                <div class="flex items-center space-x-6">
+                    <a href="projectfinal.html#beranda" class="hover:text-gold transition" data-id="Beranda" data-en="Home">Beranda</a>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle hover:text-gold transition flex items-center"> 
+                            <span data-id="Profil" data-en="Profile">Profil</span> <i class="fas fa-chevron-down ml-2 text-xs transition-transform duration-300"></i>
+                        </button>
+                        <div class="dropdown-menu absolute left-0 mt-2 w-48 bg-white text-black rounded-md shadow-xl py-1">
+                            <a href="sejarah.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Sejarah Sekolah" data-en="School History">Sejarah Sekolah</a>
+                            <a href="visimisi.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Visi-Misi & Nilai" data-en="Vision-Mission & Values">Visi-Misi & Nilai</a>
+                            <a href="gurukaryawan.html" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Guru & Karyawan" data-en="Teachers & Staff">Guru & Karyawan</a>
+                            <a href="aset/KALENDER_AKADEMIK_GENAP_2425.pdf" target="_blank" class="block px-4 py-2 text-sm hover:bg-blue-dark hover:text-yellow-400" data-id="Kalender Akademik" data-en="Academic Calendar">Kalender Akademik</a>
+                        </div>
+                    </div>
+                    <a href="projectfinal.html#program" class="hover:text-gold transition" data-id="Program Keahlian" data-en="Expertise Programs">Program</a>
+                    <a href="projectfinal.html#pendaftaran" class="hover:text-gold transition" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a>
+                    <a href="projectfinal.html#event" class="hover:text-gold transition" data-id="Event" data-en="Events">Event</a>
+                    <a href="projectfinal.html#galeri" class="hover:text-gold transition" data-id="Galeri" data-en="Gallery">Galeri</a>
+                    <a href="projectfinal.html#kontak" class="hover:text-gold transition" data-id="Kontak" data-en="Contact">Kontak</a>
+                </div>
+                <div class="flex items-center space-x-4 ml-6 border-l pl-6 border-gray-300">
+                    <button id="lang-switcher" class="hover:text-gold transition font-semibold text-sm">EN</button>
+                </div>
+            </div>
+            <div class="md:hidden flex items-center space-x-4">
+                <button id="lang-switcher-mobile" class="hover:text-gold transition font-semibold text-sm text-blue-dark">EN</button>
+                <button id="mobile-menu-button" class="text-blue-dark focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="pt-32 pb-16">
+        <section id="teachers-staff" class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl font-extrabold text-blue-dark text-center mb-4" data-id="Guru & Karyawan" data-en="Teachers & Staff">Guru & Karyawan</h1>
+            <p class="text-center text-gray-500 mb-12" data-id="Tim profesional yang berdedikasi untuk mencetak generasi berkarakter." data-en="A dedicated team of professionals to shape a generation of character.">Tim profesional yang berdedikasi untuk mencetak generasi berkarakter.</p>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <button class="filter-button bg-blue-dark text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-blue-800 transition-colors duration-300 active" data-filter="all" data-id="Semua" data-en="All">Semua</button>
+                <button class="filter-button bg-white text-blue-dark font-semibold py-2 px-6 rounded-full shadow-md hover:bg-gray-200 transition-colors duration-300" data-filter="pimpinan" data-id="Pimpinan" data-en="Leadership">Pimpinan</button>
+                <button class="filter-button bg-white text-blue-dark font-semibold py-2 px-6 rounded-full shadow-md hover:bg-gray-200 transition-colors duration-300" data-filter="sd-tk" data-id="SD & TK" data-en="Elementary & Kindergarten">SD & TK</button>
+                <button class="filter-button bg-white text-blue-dark font-semibold py-2 px-6 rounded-full shadow-md hover:bg-gray-200 transition-colors duration-300" data-filter="smp" data-id="SMP" data-en="Junior High">SMP</button>
+                <button class="filter-button bg-white text-blue-dark font-semibold py-2 px-6 rounded-full shadow-md hover:bg-gray-200 transition-colors duration-300" data-filter="smak" data-id="SMAK" data-en="Vocational High">SMAK</button>
+                <button class="filter-button bg-white text-blue-dark font-semibold py-2 px-6 rounded-full shadow-md hover:bg-gray-200 transition-colors duration-300" data-filter="karyawan" data-id="Karyawan" data-en="Staff">Karyawan</button>
+            </div>
+<div id="staff-list" class="grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+    <!-- kepala sekolah SDTK -->
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="pimpinan">
+        <img src="asetguru/guru (1).jpg" alt="Foto Pimpinan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Indah S.Pd</h3>
+            <p class="text-sm text-gray-500" data-id="Kepala Sekolah" data-en="Principal">Kepala Sekolah SDTK</p>
+        </div>
+    </div>
+
+    <!-- kepala sekolah SMP -->
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="pimpinan">
+        <img src="asetguru/guru (2).jpg" alt="Foto Pimpinan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Pastor Jhon</h3>
+            <p class="text-sm text-gray-500" data-id="Kepala Sekolah" data-en="Principal">Kepala Sekolah SMP</p>
+        </div>
+    </div>
+    <!-- kepala sekolah SMAK -->
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="pimpinan">
+        <img src="asetguru/guru (3).jpg" alt="Foto Pimpinan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Jeremy S.Pd</h3>
+            <p class="text-sm text-gray-500" data-id="Kepala Sekolah" data-en="Principal">Kepala Sekolah SMAK</p>
+        </div>
+    </div>
+
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="sd-tk">
+        <img src="asetguru/guru (4).jpg" alt="Foto Guru SD" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SD #1</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Kelas" data-en="Class Teacher">Guru Kelas</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="sd-tk">
+        <img src="asetguru/guru (5).jpg" alt="Foto Guru SD" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SD #2</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Olahraga" data-en="P.E. Teacher">Guru Olahraga</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="sd-tk">
+        <img src="asetguru/guru (6).jpg" alt="Foto Guru SD" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SD #3</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Bahasa Inggris" data-en="English Teacher">Guru Bahasa Inggris</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="sd-tk">
+        <img src="asetguru/guru (1).jpg" alt="Foto Guru SD" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SD #4</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Seni" data-en="Art Teacher">Guru Seni</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="sd-tk">
+        <img src="asetguru/guru (2).jpg" alt="Foto Guru TK" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru TK #5</h3>
+            <p class="text-sm text-gray-500" data-id="Wali Kelas TK" data-en="Kindergarten Homeroom Teacher">Wali Kelas TK</p>
+        </div>
+    </div>
+
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smp">
+        <img src="asetguru/guru (3).jpg" alt="Foto Guru SMP" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMP #1</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Matematika" data-en="Mathematics Teacher">Guru Matematika</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smp">
+        <img src="asetguru/guru (4).jpg" alt="Foto Guru SMP" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMP #2</h3>
+            <p class="text-sm text-gray-500" data-id="Guru IPA" data-en="Science Teacher">Guru IPA</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smp">
+        <img src="asetguru/guru (5).jpg" alt="Foto Guru SMP" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMP #3</h3>
+            <p class="text-sm text-gray-500" data-id="Guru IPS" data-en="Social Studies Teacher">Guru IPS</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smp">
+        <img src="asetguru/guru (6).jpg" alt="Foto Guru SMP" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMP #4</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Bahasa Indonesia" data-en="Indonesian Teacher">Guru Bahasa Indonesia</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smp">
+        <img src="asetguru/guru (1).jpg" alt="Foto Guru SMP" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMP #5</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Bimbingan Konseling" data-en="Counseling Teacher">Guru Bimbingan Konseling</p>
+        </div>
+    </div>
+
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smak">
+        <img src="asetguru/guru (2).jpg" alt="Foto Guru SMAK" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMAK #1</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Akuntansi" data-en="Accounting Teacher">Guru Akuntansi</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smak">
+        <img src="asetguru/guru (3).jpg" alt="Foto Guru SMAK" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMAK #2</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Pemasaran" data-en="Marketing Teacher">Guru Pemasaran</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smak">
+        <img src="asetguru/guru (4).jpg" alt="Foto Guru SMAK" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMAK #3</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Perhotelan" data-en="Hospitality Teacher">Guru Perhotelan</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smak">
+        <img src="asetguru/guru (5).jpg" alt="Foto Guru SMAK" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMAK #4</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Tata Boga" data-en="Culinary Teacher">Guru Tata Boga</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="smak">
+        <img src="asetguru/karyawan (4).jpg" alt="Foto Guru SMAK" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Guru SMAK #5</h3>
+            <p class="text-sm text-gray-500" data-id="Guru Bahasa Jerman" data-en="German Language Teacher">Guru Bahasa Jerman</p>
+        </div>
+    </div>
+
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="karyawan">
+        <img src="asetguru/karyawan (1).jpg" alt="Foto Karyawan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Anna Dewi</h3>
+            <p class="text-sm text-gray-500" data-id="Staf Administrasi" data-en="Administration Staff">Staf Administrasi</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="karyawan">
+        <img src="asetguru/karyawan (2).jpg" alt="Foto Karyawan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Karmin Dani</h3>
+            <p class="text-sm text-gray-500" data-id="Staf Keuangan" data-en="Finance Staff">Staf Keuangan</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="karyawan">
+        <img src="asetguru/karyawan (3).jpg" alt="Foto Karyawan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Teddy</h3>
+            <p class="text-sm text-gray-500" data-id="Staf Pustakawan" data-en="Librarian Staff">Staf Pustakawan</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="karyawan">
+        <img src="asetguru/karyawan (4).jpg" alt="Foto Karyawan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Sonny Yoman </h3>
+            <p class="text-sm text-gray-500" data-id="Staf Kebersihan" data-en="Cleaning Staff">Staf Kebersihan</p>
+        </div>
+    </div>
+    <div class="staff-member bg-white p-6 rounded-lg shadow-md flex items-center space-x-4 transition-transform duration-300 hover:scale-105" data-category="karyawan">
+        <img src="asetguru/karyawan (5).jpg" alt="Foto Karyawan" class="w-16 h-16 rounded-full object-cover">
+        <div>
+            <h3 class="font-bold text-lg text-blue-dark">Andi Kobus</h3>
+            <p class="text-sm text-gray-500" data-id="Staf Satpam" data-en="Security Staff">Staf Satpam</p>
+        </div>
+    </div>
+</div>
+        </section>
+    </main>
+
+<!--Section untuk Footer-->
+    <footer class="bg-blue-dark text-white pt-12 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h1 class="text-xl font-bold text-gold mb-1">Bali Star Academy</h1>
+                    <p class="text-gray-400" data-id="Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah." data-en="Professional education based on divine character for a bright future.">Pendidikan profesional berbasis karakter ilahi untuk masa depan cerah.</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Navigasi" data-en="Navigation">Navigasi</h3>
+                    <ul class="space-y-0 text-gray-400 footer-links">
+                        <li><a href="projectfinal.html#beranda" class="hover:text-gold" data-id="Beranda" data-en="Home">Beranda</a></li>
+                        <li><a href="projectfinal.html#profil" class="hover:text-gold" data-id="Profil" data-en="Profile">Profil</a></li>
+                        <li> <a href="projectfinal.html#pendaftaran" class="hover:text-gold" data-id="Pendaftaran" data-en="Registration">Pendaftaran</a></li>
+                        <li> <a href="projectfinal.html#event" class="hover:text-gold" data-id="Event" data-en="Event">Event</a></li>
+                        <li> <a href="projectfinal.html#galeri" class="hover:text-gold" data-id="Galeri" data-en="Gallery">Galeri</a></li>
+                        <li><a href="projectfinal.html#kontak" class="hover:text-gold" data-id="Kontak" data-en="Contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Kontak" data-en="Contact">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>081216205232</li>
+                        <li>balistaracademy@gmail.com</li>
+                        <li>Jl. Bypass Ngurah Rai No. 247</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4" data-id="Ikuti Kami" data-en="Follow Us">Ikuti Kami</h3>
+                    <div class="flex space-x-4 social-icons">
+                        <a href="https://www.facebook.com/BaliStarAcademy/?locale=id_ID" target="_blank"rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/bsa.id/" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-gold"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@balistaracademy" target="_blank" rel="noopener noreferer" class="text-2xl hover:text-gold"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 text-center pt-6 text-gray-500 text-sm" data-id="&copy; 2025 Bali Star Academy. All Rights Reserved." data-en="&copy; 2025 Bali Star Academy. All Rights Reserved.">
+                &copy; 2025 Bali Star Academy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <script src="projectfinal.js"></script>
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-button');
+        const staffList = document.querySelectorAll('.staff-member');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.dataset.filter;
+                
+                // Hapus kelas 'active' dari semua tombol
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active', 'bg-blue-dark', 'text-white');
+                    btn.classList.add('bg-white', 'text-blue-dark');
+                });
+                
+                // Tambahkan kelas 'active' ke tombol yang diklik
+                button.classList.add('active', 'bg-blue-dark', 'text-white');
+                button.classList.remove('bg-white', 'text-blue-dark');
+
+                // Tampilkan atau sembunyikan anggota staf
+                staffList.forEach(member => {
+                    if (filter === 'all' || member.dataset.category === filter) {
+                        member.style.display = 'flex';
+                    } else {
+                        member.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
